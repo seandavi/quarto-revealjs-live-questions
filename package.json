@@ -23,10 +23,10 @@
     "test": "bun test"
   },
   "dependencies": {
-    "@hono/node-server": "^2.1.6",
-    "hono": "^4.13.17",
+    "@hono/node-server": "^2.1.11",
+    "hono": "^5.0.1",
     "qrcode-generator": "^2.0.4",
-    "ws": "^8.22.1"
+    "ws": "^8.23.2"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261031.1",
