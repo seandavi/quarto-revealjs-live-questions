@@ -3,7 +3,7 @@
 # Build: bundle the Node server and the audience page script with Bun.
 # The output is plain JavaScript, so this stage runs on the build host's own
 # platform and a multi-platform build bundles once, without emulating Bun.
-FROM --platform=$BUILDPLATFORM oven/bun:1.4 AS build
+FROM --platform=$BUILDPLATFORM oven/bun:1.5 AS build
 WORKDIR /app
 COPY package.json bun.lock ./
 # Runtime dependencies are all the bundler needs (no wrangler/workerd).
